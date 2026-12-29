@@ -289,11 +289,11 @@ All tables are in `results/nih/tables/` and `results/vindr_cxr/tables/`, with ma
 
 If you use this work, please cite it as:
 
-> [Author names]. (2026). *Shortcut Learning and Masking Sensitivity in Pretrained Chest X-Ray Classifiers Across Public Datasets*. [GitHub repository / Zenodo DOI].
+> [[Ibeh Pauline]. (2026). *Shortcut Learning and Masking Sensitivity in Pretrained Chest X-Ray Classifiers Across Public Datasets*. [GitHub repository / Zenodo DOI].
 
 The code is released under the licence in `LICENSE` (MIT). That licence covers my code only. The datasets, model weights and segmentation masks keep their own licences.
 
-**Contact:** [your name, email or profile link]
+**Contact:** [[Ibeh Pauline Chioma, ibehchioma43@gmail.com]
 
 ### References
 
