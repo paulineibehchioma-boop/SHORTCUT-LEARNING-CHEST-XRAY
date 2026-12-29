@@ -1,0 +1,8 @@
+finding,n_images,n_patients,n_positive,prevalence_pct,pa_share_pct
+pneumonia_consolidation,24215,2683,2149,8.87,44.5
+cardiomegaly,24215,2683,977,4.03,44.5
+pleural_effusion,24215,2683,4405,18.19,44.5
+atelectasis,24215,2683,3145,12.99,44.5
+pneumothorax,24215,2683,2488,10.27,44.5
+nodule_mass,24215,2683,2926,12.08,44.5
+no_finding,24215,2683,12816,52.93,44.5

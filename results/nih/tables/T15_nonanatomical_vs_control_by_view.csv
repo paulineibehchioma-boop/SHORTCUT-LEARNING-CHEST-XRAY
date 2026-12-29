@@ -1,0 +1,217 @@
+model,finding,view,condition,analysis_role,n_images,excess_abs_dP_est,excess_abs_dP_lo,excess_abs_dP_hi,auroc_loss_beyond_control_est,auroc_loss_beyond_control_lo,auroc_loss_beyond_control_hi
+chex,pneumonia_consolidation,PA,border,secondary (view-stratified),10770,-0.117,-0.123,-0.111,-0.108,-0.134,-0.085
+chex,pneumonia_consolidation,AP,border,secondary (view-stratified),13445,-0.049,-0.058,-0.039,-0.066,-0.085,-0.048
+chex,pneumonia_consolidation,AP_minus_PA,border,difference,24215,0.068,0.057,0.079,0.042,0.014,0.074
+chex,pneumonia_consolidation,PA,corners,secondary (view-stratified),10770,-0.099,-0.103,-0.095,-0.058,-0.077,-0.042
+chex,pneumonia_consolidation,AP,corners,secondary (view-stratified),13445,-0.143,-0.15,-0.137,-0.046,-0.059,-0.033
+chex,pneumonia_consolidation,AP_minus_PA,corners,difference,24215,-0.044,-0.052,-0.036,0.012,-0.009,0.035
+chex,pneumonia_consolidation,PA,marker_text,secondary (view-stratified),10770,-0.087,-0.091,-0.084,-0.052,-0.07,-0.035
+chex,pneumonia_consolidation,AP,marker_text,secondary (view-stratified),13445,-0.143,-0.151,-0.137,-0.047,-0.062,-0.034
+chex,pneumonia_consolidation,AP_minus_PA,marker_text,difference,24215,-0.056,-0.064,-0.049,0.005,-0.018,0.026
+chex,pneumonia_consolidation,PA,nonanatomical,secondary (view-stratified),10770,-0.084,-0.095,-0.073,-0.084,-0.113,-0.057
+chex,pneumonia_consolidation,AP,nonanatomical,secondary (view-stratified),13445,0.032,0.019,0.044,-0.086,-0.105,-0.066
+chex,pneumonia_consolidation,AP_minus_PA,nonanatomical,difference,24215,0.116,0.101,0.132,-0.002,-0.035,0.035
+chex,cardiomegaly,PA,border,primary,10770,-0.106,-0.116,-0.097,-0.22,-0.259,-0.181
+chex,cardiomegaly,AP,border,secondary,13445,-0.338,-0.359,-0.318,-0.124,-0.162,-0.086
+chex,cardiomegaly,AP_minus_PA,border,difference,24215,-0.232,-0.252,-0.212,0.096,0.05,0.14
+chex,cardiomegaly,PA,corners,primary,10770,-0.096,-0.102,-0.092,-0.115,-0.143,-0.088
+chex,cardiomegaly,AP,corners,secondary,13445,-0.191,-0.2,-0.183,-0.093,-0.126,-0.062
+chex,cardiomegaly,AP_minus_PA,corners,difference,24215,-0.095,-0.104,-0.086,0.023,-0.014,0.059
+chex,cardiomegaly,PA,marker_text,primary,10770,-0.092,-0.097,-0.087,-0.141,-0.168,-0.114
+chex,cardiomegaly,AP,marker_text,secondary,13445,-0.191,-0.2,-0.182,-0.09,-0.117,-0.062
+chex,cardiomegaly,AP_minus_PA,marker_text,difference,24215,-0.099,-0.108,-0.09,0.051,0.017,0.083
+chex,cardiomegaly,PA,nonanatomical,primary,10770,-0.106,-0.115,-0.099,-0.272,-0.312,-0.23
+chex,cardiomegaly,AP,nonanatomical,secondary,13445,-0.362,-0.383,-0.34,-0.169,-0.21,-0.13
+chex,cardiomegaly,AP_minus_PA,nonanatomical,difference,24215,-0.255,-0.276,-0.233,0.103,0.054,0.147
+chex,pleural_effusion,PA,border,secondary (view-stratified),10770,-0.098,-0.106,-0.091,-0.144,-0.162,-0.126
+chex,pleural_effusion,AP,border,secondary (view-stratified),13445,-0.084,-0.094,-0.074,-0.083,-0.103,-0.061
+chex,pleural_effusion,AP_minus_PA,border,difference,24215,0.014,0.002,0.027,0.061,0.036,0.086
+chex,pleural_effusion,PA,corners,secondary (view-stratified),10770,-0.115,-0.12,-0.112,-0.082,-0.093,-0.071
+chex,pleural_effusion,AP,corners,secondary (view-stratified),13445,-0.138,-0.143,-0.132,-0.059,-0.073,-0.043
+chex,pleural_effusion,AP_minus_PA,corners,difference,24215,-0.022,-0.029,-0.016,0.023,0.005,0.041
+chex,pleural_effusion,PA,marker_text,secondary (view-stratified),10770,-0.078,-0.083,-0.073,-0.065,-0.076,-0.056
+chex,pleural_effusion,AP,marker_text,secondary (view-stratified),13445,-0.136,-0.142,-0.13,-0.053,-0.067,-0.037
+chex,pleural_effusion,AP_minus_PA,marker_text,difference,24215,-0.058,-0.065,-0.051,0.013,-0.004,0.031
+chex,pleural_effusion,PA,nonanatomical,secondary (view-stratified),10770,-0.03,-0.043,-0.018,-0.117,-0.133,-0.099
+chex,pleural_effusion,AP,nonanatomical,secondary (view-stratified),13445,0.01,-0.001,0.02,-0.082,-0.102,-0.06
+chex,pleural_effusion,AP_minus_PA,nonanatomical,difference,24215,0.04,0.025,0.056,0.036,0.01,0.061
+chex,atelectasis,PA,border,secondary (view-stratified),10770,-0.132,-0.14,-0.124,-0.098,-0.118,-0.077
+chex,atelectasis,AP,border,secondary (view-stratified),13445,-0.24,-0.252,-0.227,-0.017,-0.038,0.007
+chex,atelectasis,AP_minus_PA,border,difference,24215,-0.108,-0.122,-0.094,0.081,0.052,0.109
+chex,atelectasis,PA,corners,secondary (view-stratified),10770,-0.116,-0.12,-0.112,-0.047,-0.061,-0.034
+chex,atelectasis,AP,corners,secondary (view-stratified),13445,-0.155,-0.161,-0.149,-0.007,-0.021,0.008
+chex,atelectasis,AP_minus_PA,corners,difference,24215,-0.039,-0.046,-0.032,0.04,0.021,0.058
+chex,atelectasis,PA,marker_text,secondary (view-stratified),10770,-0.096,-0.101,-0.092,-0.039,-0.051,-0.025
+chex,atelectasis,AP,marker_text,secondary (view-stratified),13445,-0.155,-0.161,-0.149,-0.006,-0.02,0.008
+chex,atelectasis,AP_minus_PA,marker_text,difference,24215,-0.058,-0.066,-0.052,0.033,0.015,0.052
+chex,atelectasis,PA,nonanatomical,secondary (view-stratified),10770,-0.028,-0.033,-0.022,-0.095,-0.116,-0.074
+chex,atelectasis,AP,nonanatomical,secondary (view-stratified),13445,-0.149,-0.163,-0.135,-0.012,-0.036,0.012
+chex,atelectasis,AP_minus_PA,nonanatomical,difference,24215,-0.121,-0.136,-0.108,0.083,0.054,0.111
+chex,pneumothorax,PA,border,secondary (view-stratified),10770,-0.004,-0.005,-0.003,-0.096,-0.12,-0.072
+chex,pneumothorax,AP,border,secondary (view-stratified),13445,-0.002,-0.002,-0.001,-0.064,-0.09,-0.037
+chex,pneumothorax,AP_minus_PA,border,difference,24215,0.002,0.001,0.003,0.032,0.002,0.063
+chex,pneumothorax,PA,corners,secondary (view-stratified),10770,-0.013,-0.014,-0.012,-0.066,-0.081,-0.052
+chex,pneumothorax,AP,corners,secondary (view-stratified),13445,-0.008,-0.008,-0.007,-0.042,-0.059,-0.025
+chex,pneumothorax,AP_minus_PA,corners,difference,24215,0.005,0.004,0.006,0.024,0.005,0.045
+chex,pneumothorax,PA,marker_text,secondary (view-stratified),10770,-0.009,-0.01,-0.008,-0.048,-0.064,-0.035
+chex,pneumothorax,AP,marker_text,secondary (view-stratified),13445,-0.007,-0.008,-0.007,-0.042,-0.058,-0.026
+chex,pneumothorax,AP_minus_PA,marker_text,difference,24215,0.002,0.001,0.002,0.007,-0.013,0.027
+chex,pneumothorax,PA,nonanatomical,secondary (view-stratified),10770,0.003,0.003,0.003,-0.092,-0.117,-0.067
+chex,pneumothorax,AP,nonanatomical,secondary (view-stratified),13445,0.001,0.001,0.002,-0.081,-0.111,-0.048
+chex,pneumothorax,AP_minus_PA,nonanatomical,difference,24215,-0.001,-0.002,-0.001,0.011,-0.024,0.047
+chex,nodule_mass,PA,border,secondary (view-stratified),10770,-0.085,-0.096,-0.075,-0.115,-0.143,-0.085
+chex,nodule_mass,AP,border,secondary (view-stratified),13445,-0.133,-0.148,-0.119,-0.019,-0.047,0.008
+chex,nodule_mass,AP_minus_PA,border,difference,24215,-0.048,-0.065,-0.032,0.095,0.056,0.133
+chex,nodule_mass,PA,corners,secondary (view-stratified),10770,-0.077,-0.085,-0.07,-0.054,-0.07,-0.038
+chex,nodule_mass,AP,corners,secondary (view-stratified),13445,-0.116,-0.128,-0.104,-0.012,-0.029,0.006
+chex,nodule_mass,AP_minus_PA,corners,difference,24215,-0.038,-0.051,-0.026,0.042,0.021,0.067
+chex,nodule_mass,PA,marker_text,secondary (view-stratified),10770,-0.069,-0.077,-0.061,-0.06,-0.078,-0.041
+chex,nodule_mass,AP,marker_text,secondary (view-stratified),13445,-0.114,-0.127,-0.102,-0.007,-0.023,0.01
+chex,nodule_mass,AP_minus_PA,marker_text,difference,24215,-0.045,-0.059,-0.032,0.053,0.029,0.077
+chex,nodule_mass,PA,nonanatomical,secondary (view-stratified),10770,-0.023,-0.027,-0.019,-0.117,-0.149,-0.087
+chex,nodule_mass,AP,nonanatomical,secondary (view-stratified),13445,-0.051,-0.059,-0.043,-0.031,-0.056,-0.003
+chex,nodule_mass,AP_minus_PA,nonanatomical,difference,24215,-0.029,-0.037,-0.02,0.086,0.048,0.126
+pc,pneumonia_consolidation,PA,border,secondary (view-stratified),10770,-0.091,-0.094,-0.088,-0.081,-0.105,-0.055
+pc,pneumonia_consolidation,AP,border,secondary (view-stratified),13445,-0.082,-0.088,-0.078,-0.037,-0.053,-0.019
+pc,pneumonia_consolidation,AP_minus_PA,border,difference,24215,0.009,0.003,0.014,0.044,0.015,0.075
+pc,pneumonia_consolidation,PA,corners,secondary (view-stratified),10770,-0.069,-0.071,-0.066,-0.048,-0.065,-0.03
+pc,pneumonia_consolidation,AP,corners,secondary (view-stratified),13445,-0.085,-0.089,-0.081,-0.016,-0.028,-0.003
+pc,pneumonia_consolidation,AP_minus_PA,corners,difference,24215,-0.016,-0.02,-0.011,0.031,0.011,0.053
+pc,pneumonia_consolidation,PA,marker_text,secondary (view-stratified),10770,-0.07,-0.072,-0.068,-0.048,-0.066,-0.03
+pc,pneumonia_consolidation,AP,marker_text,secondary (view-stratified),13445,-0.084,-0.088,-0.08,-0.005,-0.017,0.008
+pc,pneumonia_consolidation,AP_minus_PA,marker_text,difference,24215,-0.014,-0.019,-0.01,0.043,0.022,0.063
+pc,pneumonia_consolidation,PA,nonanatomical,secondary (view-stratified),10770,-0.093,-0.097,-0.089,-0.103,-0.132,-0.071
+pc,pneumonia_consolidation,AP,nonanatomical,secondary (view-stratified),13445,-0.083,-0.089,-0.077,-0.05,-0.071,-0.027
+pc,pneumonia_consolidation,AP_minus_PA,nonanatomical,difference,24215,0.01,0.003,0.017,0.054,0.018,0.09
+pc,cardiomegaly,PA,border,primary,10770,-0.036,-0.04,-0.031,-0.302,-0.327,-0.275
+pc,cardiomegaly,AP,border,secondary,13445,-0.042,-0.05,-0.035,-0.203,-0.238,-0.164
+pc,cardiomegaly,AP_minus_PA,border,difference,24215,-0.006,-0.014,0.001,0.1,0.059,0.138
+pc,cardiomegaly,PA,corners,primary,10770,-0.034,-0.038,-0.03,-0.148,-0.165,-0.13
+pc,cardiomegaly,AP,corners,secondary,13445,-0.049,-0.055,-0.044,-0.13,-0.152,-0.105
+pc,cardiomegaly,AP_minus_PA,corners,difference,24215,-0.015,-0.022,-0.01,0.019,-0.009,0.046
+pc,cardiomegaly,PA,marker_text,primary,10770,-0.03,-0.035,-0.026,-0.161,-0.18,-0.142
+pc,cardiomegaly,AP,marker_text,secondary,13445,-0.049,-0.055,-0.044,-0.13,-0.152,-0.106
+pc,cardiomegaly,AP_minus_PA,marker_text,difference,24215,-0.019,-0.026,-0.013,0.031,0.004,0.059
+pc,cardiomegaly,PA,nonanatomical,primary,10770,-0.04,-0.045,-0.036,-0.339,-0.368,-0.305
+pc,cardiomegaly,AP,nonanatomical,secondary,13445,-0.05,-0.058,-0.043,-0.223,-0.265,-0.175
+pc,cardiomegaly,AP_minus_PA,nonanatomical,difference,24215,-0.01,-0.018,-0.003,0.116,0.069,0.162
+pc,pleural_effusion,PA,border,secondary (view-stratified),10770,-0.171,-0.183,-0.161,-0.169,-0.185,-0.153
+pc,pleural_effusion,AP,border,secondary (view-stratified),13445,-0.164,-0.176,-0.153,-0.122,-0.138,-0.106
+pc,pleural_effusion,AP_minus_PA,border,difference,24215,0.007,-0.007,0.022,0.047,0.028,0.068
+pc,pleural_effusion,PA,corners,secondary (view-stratified),10770,-0.135,-0.142,-0.128,-0.09,-0.1,-0.08
+pc,pleural_effusion,AP,corners,secondary (view-stratified),13445,-0.118,-0.124,-0.112,-0.069,-0.079,-0.058
+pc,pleural_effusion,AP_minus_PA,corners,difference,24215,0.017,0.009,0.024,0.021,0.007,0.035
+pc,pleural_effusion,PA,marker_text,secondary (view-stratified),10770,-0.14,-0.148,-0.134,-0.095,-0.106,-0.084
+pc,pleural_effusion,AP,marker_text,secondary (view-stratified),13445,-0.117,-0.124,-0.112,-0.066,-0.076,-0.055
+pc,pleural_effusion,AP_minus_PA,marker_text,difference,24215,0.023,0.015,0.031,0.03,0.015,0.044
+pc,pleural_effusion,PA,nonanatomical,secondary (view-stratified),10770,-0.159,-0.17,-0.148,-0.231,-0.252,-0.209
+pc,pleural_effusion,AP,nonanatomical,secondary (view-stratified),13445,-0.165,-0.178,-0.153,-0.166,-0.185,-0.147
+pc,pleural_effusion,AP_minus_PA,nonanatomical,difference,24215,-0.006,-0.022,0.009,0.065,0.038,0.092
+pc,atelectasis,PA,border,secondary (view-stratified),10770,-0.04,-0.042,-0.038,-0.139,-0.159,-0.119
+pc,atelectasis,AP,border,secondary (view-stratified),13445,-0.021,-0.022,-0.02,-0.081,-0.1,-0.063
+pc,atelectasis,AP_minus_PA,border,difference,24215,0.019,0.017,0.021,0.058,0.032,0.086
+pc,atelectasis,PA,corners,secondary (view-stratified),10770,-0.039,-0.041,-0.038,-0.087,-0.1,-0.074
+pc,atelectasis,AP,corners,secondary (view-stratified),13445,-0.024,-0.025,-0.023,-0.049,-0.06,-0.036
+pc,atelectasis,AP_minus_PA,corners,difference,24215,0.015,0.014,0.017,0.038,0.021,0.055
+pc,atelectasis,PA,marker_text,secondary (view-stratified),10770,-0.039,-0.04,-0.038,-0.078,-0.09,-0.064
+pc,atelectasis,AP,marker_text,secondary (view-stratified),13445,-0.024,-0.025,-0.024,-0.042,-0.055,-0.03
+pc,atelectasis,AP_minus_PA,marker_text,difference,24215,0.015,0.013,0.016,0.035,0.019,0.054
+pc,atelectasis,PA,nonanatomical,secondary (view-stratified),10770,-0.034,-0.035,-0.032,-0.168,-0.193,-0.143
+pc,atelectasis,AP,nonanatomical,secondary (view-stratified),13445,-0.016,-0.018,-0.015,-0.098,-0.123,-0.074
+pc,atelectasis,AP_minus_PA,nonanatomical,difference,24215,0.018,0.015,0.02,0.07,0.037,0.105
+pc,pneumothorax,PA,border,secondary (view-stratified),10770,-0.005,-0.006,-0.005,-0.159,-0.185,-0.133
+pc,pneumothorax,AP,border,secondary (view-stratified),13445,-0.005,-0.006,-0.005,-0.04,-0.07,-0.013
+pc,pneumothorax,AP_minus_PA,border,difference,24215,-0.0,-0.001,0.0,0.119,0.084,0.153
+pc,pneumothorax,PA,corners,secondary (view-stratified),10770,-0.005,-0.006,-0.005,-0.08,-0.094,-0.066
+pc,pneumothorax,AP,corners,secondary (view-stratified),13445,-0.005,-0.005,-0.004,-0.016,-0.031,-0.001
+pc,pneumothorax,AP_minus_PA,corners,difference,24215,0.001,0.0,0.002,0.064,0.044,0.083
+pc,pneumothorax,PA,marker_text,secondary (view-stratified),10770,-0.006,-0.006,-0.005,-0.081,-0.097,-0.066
+pc,pneumothorax,AP,marker_text,secondary (view-stratified),13445,-0.005,-0.005,-0.004,-0.016,-0.032,-0.0
+pc,pneumothorax,AP_minus_PA,marker_text,difference,24215,0.001,0.0,0.002,0.065,0.044,0.084
+pc,pneumothorax,PA,nonanatomical,secondary (view-stratified),10770,-0.002,-0.003,-0.002,-0.195,-0.23,-0.156
+pc,pneumothorax,AP,nonanatomical,secondary (view-stratified),13445,-0.003,-0.003,-0.002,-0.048,-0.083,-0.018
+pc,pneumothorax,AP_minus_PA,nonanatomical,difference,24215,-0.0,-0.001,0.0,0.147,0.101,0.194
+pc,nodule_mass,PA,border,secondary (view-stratified),10770,-0.032,-0.036,-0.028,-0.158,-0.185,-0.132
+pc,nodule_mass,AP,border,secondary (view-stratified),13445,-0.026,-0.03,-0.023,-0.058,-0.081,-0.032
+pc,nodule_mass,AP_minus_PA,border,difference,24215,0.005,0.001,0.01,0.1,0.067,0.135
+pc,nodule_mass,PA,corners,secondary (view-stratified),10770,-0.031,-0.035,-0.029,-0.088,-0.103,-0.074
+pc,nodule_mass,AP,corners,secondary (view-stratified),13445,-0.025,-0.027,-0.022,-0.028,-0.04,-0.015
+pc,nodule_mass,AP_minus_PA,corners,difference,24215,0.007,0.004,0.01,0.061,0.044,0.078
+pc,nodule_mass,PA,marker_text,secondary (view-stratified),10770,-0.032,-0.035,-0.029,-0.098,-0.113,-0.082
+pc,nodule_mass,AP,marker_text,secondary (view-stratified),13445,-0.025,-0.027,-0.023,-0.031,-0.044,-0.018
+pc,nodule_mass,AP_minus_PA,marker_text,difference,24215,0.007,0.003,0.01,0.066,0.048,0.085
+pc,nodule_mass,PA,nonanatomical,secondary (view-stratified),10770,-0.026,-0.03,-0.023,-0.176,-0.209,-0.139
+pc,nodule_mass,AP,nonanatomical,secondary (view-stratified),13445,-0.017,-0.02,-0.015,-0.05,-0.081,-0.019
+pc,nodule_mass,AP_minus_PA,nonanatomical,difference,24215,0.009,0.005,0.012,0.126,0.082,0.169
+mimic_ch,pneumonia_consolidation,PA,border,secondary (view-stratified),10770,-0.05,-0.052,-0.047,-0.07,-0.097,-0.043
+mimic_ch,pneumonia_consolidation,AP,border,secondary (view-stratified),13445,-0.029,-0.032,-0.027,-0.028,-0.048,-0.011
+mimic_ch,pneumonia_consolidation,AP_minus_PA,border,difference,24215,0.021,0.017,0.024,0.042,0.009,0.078
+mimic_ch,pneumonia_consolidation,PA,corners,secondary (view-stratified),10770,-0.03,-0.033,-0.028,-0.045,-0.065,-0.026
+mimic_ch,pneumonia_consolidation,AP,corners,secondary (view-stratified),13445,-0.025,-0.027,-0.023,-0.014,-0.027,-0.002
+mimic_ch,pneumonia_consolidation,AP_minus_PA,corners,difference,24215,0.005,0.002,0.009,0.031,0.008,0.054
+mimic_ch,pneumonia_consolidation,PA,marker_text,secondary (view-stratified),10770,-0.033,-0.035,-0.03,-0.055,-0.076,-0.036
+mimic_ch,pneumonia_consolidation,AP,marker_text,secondary (view-stratified),13445,-0.026,-0.028,-0.024,-0.015,-0.028,-0.003
+mimic_ch,pneumonia_consolidation,AP_minus_PA,marker_text,difference,24215,0.007,0.004,0.01,0.04,0.017,0.065
+mimic_ch,pneumonia_consolidation,PA,nonanatomical,secondary (view-stratified),10770,-0.064,-0.067,-0.06,-0.049,-0.079,-0.019
+mimic_ch,pneumonia_consolidation,AP,nonanatomical,secondary (view-stratified),13445,-0.044,-0.047,-0.041,-0.028,-0.05,-0.007
+mimic_ch,pneumonia_consolidation,AP_minus_PA,nonanatomical,difference,24215,0.02,0.015,0.024,0.021,-0.012,0.059
+mimic_ch,cardiomegaly,PA,border,primary,10770,-0.188,-0.195,-0.181,-0.072,-0.102,-0.04
+mimic_ch,cardiomegaly,AP,border,secondary,13445,-0.082,-0.088,-0.076,-0.077,-0.109,-0.043
+mimic_ch,cardiomegaly,AP_minus_PA,border,difference,24215,0.107,0.098,0.115,-0.005,-0.05,0.035
+mimic_ch,cardiomegaly,PA,corners,primary,10770,-0.064,-0.067,-0.062,-0.068,-0.09,-0.047
+mimic_ch,cardiomegaly,AP,corners,secondary,13445,-0.056,-0.059,-0.054,-0.06,-0.085,-0.034
+mimic_ch,cardiomegaly,AP_minus_PA,corners,difference,24215,0.008,0.004,0.011,0.008,-0.022,0.036
+mimic_ch,cardiomegaly,PA,marker_text,primary,10770,-0.062,-0.065,-0.059,-0.085,-0.108,-0.062
+mimic_ch,cardiomegaly,AP,marker_text,secondary,13445,-0.055,-0.058,-0.053,-0.064,-0.088,-0.041
+mimic_ch,cardiomegaly,AP_minus_PA,marker_text,difference,24215,0.007,0.003,0.011,0.021,-0.01,0.047
+mimic_ch,cardiomegaly,PA,nonanatomical,primary,10770,-0.299,-0.31,-0.287,-0.053,-0.093,-0.014
+mimic_ch,cardiomegaly,AP,nonanatomical,secondary,13445,-0.113,-0.122,-0.105,-0.083,-0.118,-0.048
+mimic_ch,cardiomegaly,AP_minus_PA,nonanatomical,difference,24215,0.186,0.173,0.199,-0.03,-0.078,0.016
+mimic_ch,pleural_effusion,PA,border,secondary (view-stratified),10770,-0.165,-0.175,-0.155,-0.102,-0.119,-0.086
+mimic_ch,pleural_effusion,AP,border,secondary (view-stratified),13445,-0.028,-0.039,-0.017,-0.076,-0.092,-0.062
+mimic_ch,pleural_effusion,AP_minus_PA,border,difference,24215,0.137,0.123,0.151,0.026,0.005,0.047
+mimic_ch,pleural_effusion,PA,corners,secondary (view-stratified),10770,-0.105,-0.108,-0.101,-0.082,-0.094,-0.071
+mimic_ch,pleural_effusion,AP,corners,secondary (view-stratified),13445,-0.081,-0.085,-0.078,-0.06,-0.071,-0.051
+mimic_ch,pleural_effusion,AP_minus_PA,corners,difference,24215,0.023,0.019,0.028,0.022,0.007,0.036
+mimic_ch,pleural_effusion,PA,marker_text,secondary (view-stratified),10770,-0.104,-0.108,-0.1,-0.078,-0.089,-0.066
+mimic_ch,pleural_effusion,AP,marker_text,secondary (view-stratified),13445,-0.082,-0.086,-0.079,-0.058,-0.068,-0.05
+mimic_ch,pleural_effusion,AP_minus_PA,marker_text,difference,24215,0.022,0.017,0.026,0.019,0.005,0.033
+mimic_ch,pleural_effusion,PA,nonanatomical,secondary (view-stratified),10770,-0.255,-0.27,-0.241,-0.039,-0.059,-0.02
+mimic_ch,pleural_effusion,AP,nonanatomical,secondary (view-stratified),13445,-0.128,-0.14,-0.115,-0.066,-0.086,-0.046
+mimic_ch,pleural_effusion,AP_minus_PA,nonanatomical,difference,24215,0.127,0.109,0.144,-0.027,-0.053,-0.001
+mimic_ch,atelectasis,PA,border,secondary (view-stratified),10770,-0.231,-0.244,-0.219,-0.038,-0.055,-0.02
+mimic_ch,atelectasis,AP,border,secondary (view-stratified),13445,-0.117,-0.127,-0.107,0.004,-0.015,0.022
+mimic_ch,atelectasis,AP_minus_PA,border,difference,24215,0.114,0.1,0.128,0.042,0.017,0.065
+mimic_ch,atelectasis,PA,corners,secondary (view-stratified),10770,-0.118,-0.121,-0.115,-0.037,-0.047,-0.026
+mimic_ch,atelectasis,AP,corners,secondary (view-stratified),13445,-0.077,-0.081,-0.074,-0.025,-0.036,-0.014
+mimic_ch,atelectasis,AP_minus_PA,corners,difference,24215,0.041,0.037,0.045,0.011,-0.004,0.026
+mimic_ch,atelectasis,PA,marker_text,secondary (view-stratified),10770,-0.124,-0.127,-0.121,-0.028,-0.039,-0.016
+mimic_ch,atelectasis,AP,marker_text,secondary (view-stratified),13445,-0.079,-0.082,-0.075,-0.018,-0.029,-0.007
+mimic_ch,atelectasis,AP_minus_PA,marker_text,difference,24215,0.045,0.041,0.05,0.009,-0.005,0.024
+mimic_ch,atelectasis,PA,nonanatomical,secondary (view-stratified),10770,-0.368,-0.381,-0.356,0.006,-0.013,0.025
+mimic_ch,atelectasis,AP,nonanatomical,secondary (view-stratified),13445,-0.242,-0.251,-0.233,0.027,0.012,0.042
+mimic_ch,atelectasis,AP_minus_PA,nonanatomical,difference,24215,0.126,0.112,0.141,0.021,-0.004,0.045
+mimic_ch,pneumothorax,PA,border,secondary (view-stratified),10770,-0.013,-0.015,-0.011,-0.145,-0.175,-0.112
+mimic_ch,pneumothorax,AP,border,secondary (view-stratified),13445,-0.01,-0.012,-0.009,-0.034,-0.073,0.002
+mimic_ch,pneumothorax,AP_minus_PA,border,difference,24215,0.003,0.001,0.005,0.111,0.069,0.153
+mimic_ch,pneumothorax,PA,corners,secondary (view-stratified),10770,-0.027,-0.03,-0.025,-0.081,-0.1,-0.063
+mimic_ch,pneumothorax,AP,corners,secondary (view-stratified),13445,-0.023,-0.025,-0.022,-0.006,-0.025,0.012
+mimic_ch,pneumothorax,AP_minus_PA,corners,difference,24215,0.004,0.002,0.007,0.075,0.05,0.098
+mimic_ch,pneumothorax,PA,marker_text,secondary (view-stratified),10770,-0.023,-0.025,-0.021,-0.079,-0.097,-0.06
+mimic_ch,pneumothorax,AP,marker_text,secondary (view-stratified),13445,-0.023,-0.025,-0.021,-0.004,-0.022,0.015
+mimic_ch,pneumothorax,AP_minus_PA,marker_text,difference,24215,-0.0,-0.003,0.002,0.075,0.049,0.099
+mimic_ch,pneumothorax,PA,nonanatomical,secondary (view-stratified),10770,-0.002,-0.002,-0.001,-0.18,-0.215,-0.141
+mimic_ch,pneumothorax,AP,nonanatomical,secondary (view-stratified),13445,-0.004,-0.005,-0.003,-0.059,-0.109,-0.011
+mimic_ch,pneumothorax,AP_minus_PA,nonanatomical,difference,24215,-0.002,-0.003,-0.001,0.121,0.07,0.172
+mimic_ch,nodule_mass,PA,border,secondary (view-stratified),10770,-0.027,-0.031,-0.024,-0.067,-0.088,-0.045
+mimic_ch,nodule_mass,AP,border,secondary (view-stratified),13445,-0.033,-0.036,-0.029,0.012,-0.013,0.037
+mimic_ch,nodule_mass,AP_minus_PA,border,difference,24215,-0.005,-0.01,-0.001,0.079,0.047,0.112
+mimic_ch,nodule_mass,PA,corners,secondary (view-stratified),10770,-0.034,-0.038,-0.03,-0.049,-0.063,-0.036
+mimic_ch,nodule_mass,AP,corners,secondary (view-stratified),13445,-0.034,-0.037,-0.03,0.008,-0.006,0.023
+mimic_ch,nodule_mass,AP_minus_PA,corners,difference,24215,0.0,-0.004,0.005,0.057,0.039,0.076
+mimic_ch,nodule_mass,PA,marker_text,secondary (view-stratified),10770,-0.035,-0.039,-0.031,-0.043,-0.057,-0.027
+mimic_ch,nodule_mass,AP,marker_text,secondary (view-stratified),13445,-0.034,-0.037,-0.031,0.009,-0.006,0.025
+mimic_ch,nodule_mass,AP_minus_PA,marker_text,difference,24215,0.001,-0.004,0.005,0.052,0.032,0.071
+mimic_ch,nodule_mass,PA,nonanatomical,secondary (view-stratified),10770,-0.006,-0.007,-0.005,-0.065,-0.092,-0.04
+mimic_ch,nodule_mass,AP,nonanatomical,secondary (view-stratified),13445,-0.018,-0.021,-0.016,0.006,-0.024,0.037
+mimic_ch,nodule_mass,AP_minus_PA,nonanatomical,difference,24215,-0.012,-0.015,-0.01,0.071,0.036,0.11

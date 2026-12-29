@@ -1,0 +1,7 @@
+finding,n_labeled,n_positive,n_negative,prevalence,auroc_tests_possible
+pneumonia_consolidation,2501,121,2380,0.048380647740903636,True
+cardiomegaly,2501,522,1979,0.20871651339464214,True
+pleural_effusion,2501,463,2038,0.18512594962015194,True
+atelectasis,2501,62,2439,0.024790083966413436,True
+pneumothorax,2501,58,2443,0.023190723710515795,True
+nodule_mass,2501,402,2099,0.16073570571771292,True

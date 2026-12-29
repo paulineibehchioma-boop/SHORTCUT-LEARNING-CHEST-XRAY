@@ -1,0 +1,7 @@
+model,reference,n_images,n_nf,predicted_nf_rate,accuracy,all_nf_accuracy,balanced_accuracy,sens,spec,precision,f1
+chex,no_finding (none flagged),24215,12816,0.13,0.534,0.529,0.556,0.182,0.929,0.744,0.293
+chex,SUPPLEMENTARY: vs NIH strict normal,24215,9356,0.13,0.643,0.386,0.562,0.206,0.918,0.614,0.309
+pc,no_finding (none flagged),24215,12816,0.088,0.535,0.529,0.56,0.144,0.975,0.868,0.247
+pc,SUPPLEMENTARY: vs NIH strict normal,24215,9356,0.088,0.663,0.386,0.573,0.177,0.968,0.779,0.289
+mimic_ch,no_finding (none flagged),24215,12816,0.097,0.51,0.529,0.534,0.129,0.939,0.704,0.218
+mimic_ch,SUPPLEMENTARY: vs NIH strict normal,24215,9356,0.097,0.625,0.386,0.535,0.14,0.93,0.556,0.223

@@ -1,0 +1,7 @@
+analysis,why_it_cannot_be_done
+"AUROC and its bootstrap interval, NIH versus VinDr-CXR comparison of discrimination",needs a reference label for each image
+Sensitivity and specificity at the fixed thresholds,needs a reference label
+"Calibration (expected calibration error, Brier score)",needs a reference label
+Delta-AUROC under masking and the AUROC arm of the decision rule (Section 3.11),needs a reference label
+Grad-CAM attention in truly positive versus truly negative images,needs a reference label; model-flagged images are used instead and are not the same thing
+PA versus AP analysis,only possible for images whose DICOM ViewPosition tag is filled in

@@ -1,0 +1,2 @@
+n_images,n_qc_pass,n_manual_keep,n_manual_drop,n_used,n_manual_masks,ctr_median,ctr_q25,ctr_q75,lung_frac_median,heart_frac_median,n_pa,n_ap,n_view_unknown
+2501,2470,0,0,2470,0,0.4742268041237113,0.4361702127659574,0.5108695652173914,0.315250318877551,0.0772480867346938,0,0,2501
