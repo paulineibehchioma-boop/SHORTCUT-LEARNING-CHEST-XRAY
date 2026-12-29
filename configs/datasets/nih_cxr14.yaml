@@ -1,0 +1,6 @@
+name: nih_cxr14
+description: NIH ChestX-ray14 (public benchmark)
+role: public_benchmark
+allow_on_kaggle: true
+input_subdir: datasets/nih-chest-xrays/data
+chexmask_csv: datasets/poeticmage/chexmask-database-a-dataset-of-anatomical-segment/ChestX-Ray8.csv

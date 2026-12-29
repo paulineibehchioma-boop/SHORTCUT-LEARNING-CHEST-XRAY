@@ -1,0 +1,53 @@
+{
+  "source": "run_record.json of the NIH run (Youden thresholds fixed on the NIH validation set, all views)",
+  "thresholds": {
+    "chex": {
+      "pneumonia_consolidation": 0.11186642,
+      "cardiomegaly": 0.09640397,
+      "pleural_effusion": 0.23431478
+    },
+    "pc": {
+      "pneumonia_consolidation": 0.074891396,
+      "cardiomegaly": 0.04018921,
+      "pleural_effusion": 0.09647915
+    },
+    "mimic_ch": {
+      "pneumonia_consolidation": 0.04412879,
+      "cardiomegaly": 0.03088536,
+      "pleural_effusion": 0.23102179
+    }
+  },
+  "weights": {
+    "chex": {
+      "file": "chex-densenet121-d121-tw-lr001-rot45-tr15-sc15-seed0-best.pt",
+      "sha256": "1a914ae802170187a4852e594708206c12468eeeefd66aa4e8e26141649d61a4",
+      "bytes": 28381998
+    },
+    "pc": {
+      "file": "pc-densenet121-d121-tw-lr001-rot45-tr15-sc15-seed0-best.pt",
+      "sha256": "a9148ef62ae4e7a31a9bed8cef22811f39681cd61e4390398936efc6280af521",
+      "bytes": 28381804
+    },
+    "mimic_ch": {
+      "file": "mimic_ch-densenet121-d121-tw-lr001-rot45-tr15-sc15-seed0-best.pt",
+      "sha256": "23b13a04459684ffa41247d068207a7657b4e1b4dec2b02431f5026bd75b1189",
+      "bytes": 28382012
+    }
+  },
+  "seed": 42,
+  "nih_packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.3",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "torchxrayvision": "1.5.7",
+    "scikit-image": "0.25.2",
+    "openpyxl": "3.1.5",
+    "pydicom": "3.0.2"
+  }
+}

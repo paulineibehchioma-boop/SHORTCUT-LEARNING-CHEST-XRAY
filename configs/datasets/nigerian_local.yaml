@@ -1,0 +1,7 @@
+name: nigerian_local
+description: Anonymised Nigerian chest radiographs (external test set)
+role: external_test
+# Section 3.12: patient images are never uploaded to external servers.
+allow_on_kaggle: false
+status: pending_ethics_approval
+input_subdir: nigerian_cxr

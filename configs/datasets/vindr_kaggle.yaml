@@ -1,0 +1,7 @@
+name: vindr_kaggle
+description: VinDr-CXR as released in the Kaggle VinBigData competition (public external set; non-commercial research/academic use only)
+role: public_external
+allow_on_kaggle: true
+# competition data is read in place from /kaggle/input and must not be redistributed (competition rules, Section 7)
+input_subdir: competitions/vinbigdata-chest-xray-abnormalities-detection
+view: PA

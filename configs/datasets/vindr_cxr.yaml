@@ -1,0 +1,10 @@
+name: vindr_cxr
+description: VinDr-CXR (Vietnam, radiologist-labelled PA chest radiographs; public external set)
+role: public_external
+allow_on_kaggle: true
+# folder (below the data root) holding the VinDr-CXR files: DICOM images + annotations/*.csv
+input_subdir: datasets/vindr-cxr
+# CheXmask CSV for VinDr-CXR (same Kaggle dataset as the NIH masks; check the file name with scripts/inspect_vindr.py)
+chexmask_csv: datasets/poeticmage/chexmask-database-a-dataset-of-anatomical-segment/VinDr-CXR.csv
+# all VinDr-CXR images are PA; the file is used for evaluation only (the models are frozen, thresholds come from NIH validation)
+view: PA

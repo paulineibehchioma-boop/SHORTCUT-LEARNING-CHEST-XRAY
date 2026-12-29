@@ -1,0 +1,22 @@
+project: shortcut_cxr
+seed: 42
+deterministic: true
+
+# Classification structure from Chapter Three, Section 3.5.3.
+# "no_finding" is DERIVED (none of the three findings present).
+targets:
+  - pneumonia_consolidation
+  - cardiomegaly
+  - pleural_effusion
+  - no_finding
+
+paths:
+  kaggle:
+    data_root: /kaggle/input
+    work_dir: /kaggle/working
+  local:
+    data_root: data
+    work_dir: outputs
+
+logging:
+  level: INFO

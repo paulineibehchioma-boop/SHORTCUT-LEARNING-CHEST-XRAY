@@ -1,0 +1,15 @@
+# Versions used for the NIH run (run_record.json). Newer versions usually work, but torchxrayvision must be 1.5.7
+# so the weight files and preprocessing are identical.
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+Pillow
+PyYAML
+torch
+torchvision
+torchxrayvision==1.5.7
+scikit-image
+openpyxl
+pydicom==3.0.2
